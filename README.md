@@ -58,6 +58,10 @@ cd McpDroid
 
 放置后再执行构建即可。相关逻辑见 `Rootfs.kt`（解压与增量修补）与 `Toolchain.kt`（工具链状态检测）。
 
+### 安装包
+
+编译好的 APK（277MB）同样超过单文件上限，不作为仓库文件，而是通过 GitHub Releases 分发。可在仓库的 Releases 页面下载 `清逆-v1.9.1-完整无损版.apk`。
+
 ## 代码结构
 
 ```
