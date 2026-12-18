@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 极简浅色主题：中性黑白灰 -->
+    <style name="Theme.McpDroid" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#111418</item>
+        <item name="colorPrimaryVariant">#111418</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#111418</item>
+        <item name="colorSecondaryVariant">#111418</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorPrimaryDark">#111418</item>
+        <item name="colorAccent">#111418</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">#F6F7F9</item>
+        <item name="android:textColorPrimary">#111418</item>
+    </style>
+</resources>

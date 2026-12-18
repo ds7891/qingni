@@ -1,0 +1,39 @@
+# 本地 SDK 路径（含本机信息，不入库）
+local.properties
+
+# 构建产物
+*.apk
+*.aab
+*.apk.idsig
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle / Kotlin 缓存
+.gradle/
+.kotlin/
+.gradle
+.kotlin
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 签名密钥（严禁入库）
+*.jks
+*.keystore
+*.p12
+*.pefk
+*.pem
+signing.properties
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 内置大资产（超过 GitHub/Gitee 100MB 上限，单独分发）
+app/src/main/assets/*.xz
+McpDroid/app/src/main/assets/*.xz
